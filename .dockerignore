@@ -1,0 +1,34 @@
+# Byte-compiled / optimised files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Git history
+.git/
+.gitignore
+
+# Runtime data (don't bake the expense store into the image)
+expenses.json
+
+# pytest cache
+.pytest_cache/
+.cache/
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Build / dist outputs
+dist/
+build/
+*.egg-info/
